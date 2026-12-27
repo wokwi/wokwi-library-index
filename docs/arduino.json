@@ -7956,6 +7956,7 @@
   "SimpleCounter",
   "SimpleDCMotor",
   "SimpleDHT",
+  "SimpleESPWifi",
   "SimpleEncoder",
   "SimpleEspNowConnection",
   "SimpleExpressions",
