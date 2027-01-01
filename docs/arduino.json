@@ -9573,6 +9573,7 @@
   "WiFiPortalESP8266",
   "WiFiProvision",
   "WiFiProvisioner",
+  "WiFiSettingsJSON",
   "WiFiSetup",
   "WiFiSpi",
   "WiFiTri",
